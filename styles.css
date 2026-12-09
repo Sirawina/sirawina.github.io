@@ -394,7 +394,6 @@ height: var(--hero-height);
 padding: 0;
 transform:
 translate(-50%, -50%)
-scale(min(1.4, calc(100vw / 672px), calc(100vh / 840px)));
 transform-origin: center center;
 }
 
