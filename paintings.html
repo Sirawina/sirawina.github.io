@@ -8,139 +8,11 @@
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="./styles.css">
 
-  <style>
-    .masonry {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      column-gap: 16px;
-      width: 100%;
-    }
- 
-    .masonry-column {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      min-width: 0;
-    }
-
-    /* IMAGE-BASED SUBPAGE HEADER */
-
-    .subpage-header {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 30px;
-      width: 100%;
-      margin: 30px 0 28px;
-      white-space: nowrap;
-    }
-
-    .subpage-back {
-      display: block;
-      line-height: 0;
-    }
-
-    .subpage-back img {
-      display: block;
-      width: auto;
-      height: 34px;
-      max-width: none;
-    }
-
-    .subpage-title {
-      display: block;
-      line-height: 0;
-    }
-
-    .subpage-title img {
-      display: block;
-      width: auto;
-      height: 28px;
-      max-width: none;
-    }
-
-    .subpage-back:hover,
-    .subpage-back:focus-visible {
-      opacity: 0.65;
-    }
-
-    .subpage-back:focus-visible {
-      outline: 2px solid var(--focus);
-      outline-offset: 4px;
-    }
-
-    /* IMAGE LIGHTBOX */
-
-    .image-toggle {
-      display: none;
-    }
-
-    .image-lightbox {
-      display: none;
-      position: fixed;
-      inset: 0;
-      z-index: 9999;
-      align-items: center;
-      justify-content: center;
-      background: rgba(0, 0, 0, 0.75);
-    }
-
-    .image-toggle:checked + .image-lightbox {
-      display: flex;
-    }
-
-    .image-lightbox img {
-      display: block;
-      max-width: 90vw;
-      max-height: 90vh;
-      width: auto;
-      height: auto;
-      cursor: zoom-out;
-    }
-
-    .masonry-item > label {
-      display: block;
-      cursor: zoom-in;
-    }
-
-    .top-link {
-      position: fixed;
-      left: 50%;
-      bottom: 20px;
-      transform: translateX(-50%);
-      display: block;
-      line-height: 0;
-    }
-
-    .top-link img {
-      display: block;
-      width: auto;
-      height: 20px;
-      max-width: none;
-    }
-
-    @media (max-width: 899px) {
-      .masonry {
-        grid-template-columns: 1fr;
-      }
-
-      .subpage-header {
-	    margin: 1px 0 0;
-        gap: 16px;
-        margin-bottom: 30px;
-      }
-
-      .subpage-title img {
-        height: 25px;
-      }
-    
-  </style>
-
 </head>
 
 <body>
 
-  <main class="subpage">
+  <main class="subpage portfolio-subpage">
 
 <header class="subpage-header">
   <a
@@ -166,7 +38,6 @@
 
 </header>
 
-
 <section
   class="masonry"
   aria-label="PAINTINGS projects"
@@ -176,137 +47,132 @@
 
     <article class="masonry-item">
 
-      <label for="image-1">
+      <div class="gallery-image">
         <img src="./Painting/9.jpg" alt="PROJECT TITLE">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
-        <p class="masonry-description"> </p>
+        <p class="masonry-description"> description</p>
       </div>
 
     </article>
 
-
     <article class="masonry-item">
 
-      <label for="image-2">
+      <div class="gallery-image">
         <img src="./Painting/2.png" alt="ANOTHER PROJECT">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
-        <p class="masonry-description"> </p>
+        <p class="masonry-description"> description</p>
       </div>
 
     </article>
 
-
     <article class="masonry-item">
 
-      <label for="image-3">
+      <div class="gallery-image">
         <img src="./Painting/3.png" alt="PROJECT NAME">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
-        <p class="masonry-description"> </p>
+        <p class="masonry-description"> description</p>
       </div>
 
     </article>
 
   </div>
 
-
   <div class="masonry-column">
 
     <article class="masonry-item">
 
-      <label for="image-4">
+      <div class="gallery-image">
         <img src="./Painting/4.png" alt="PROJECT TITLE">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
-        <p class="masonry-description"> </p>
+        <p class="masonry-description">description </p>
       </div>
 
     </article>
-
 
     <article class="masonry-item">
 
-      <label for="image-5">
+      <div class="gallery-image">
         <img src="./Painting/5.png" alt="PROJECT TITLE">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
-        <p class="masonry-description"> .</p>
+        <p class="masonry-description"> description</p>
       </div>
 
     </article>
+	
 	    <article class="masonry-item">
 
-      <label for="image-5">
+      <div class="gallery-image">
         <img src="./Painting/1.png" alt="PROJECT TITLE">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
-        <p class="masonry-description"> .</p>
+        <p class="masonry-description"> description</p>
       </div>
 
     </article>
 
   </div>
 
-
   <div class="masonry-column">
 
     <article class="masonry-item">
 
-      <label for="image-6">
+      <div class="gallery-image">
         <img src="./Painting/6.png" alt="PROJECT TITLE">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
-        <p class="masonry-description"> </p>
+        <p class="masonry-description">description </p>
       </div>
 
     </article>
-
 
     <article class="masonry-item">
 
-      <label for="image-7">
+      <div class="gallery-image">
         <img src="./Painting/7.png" alt="PROJECT TITLE">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
-        <p class="masonry-description"> </p>
+        <p class="masonry-description">description </p>
       </div>
-	  
-	      <article class="masonry-item">
 
-      <label for="image-5">
+	</article>
+
+	  <article class="masonry-item">
+
+      <div class="gallery-image">
         <img src="./Painting/8.jpg" alt="PROJECT TITLE">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
-        <p class="masonry-description"> .</p>
+        <p class="masonry-description"> description</p>
       </div>
 
     </article>
 
-    </article>
   </div>
 
 </section>
-
 
 <a
   class="top-link"
@@ -318,5 +184,6 @@
     alt="TOP"
   >
 </a>
+  </main>
 </body>
 </html>

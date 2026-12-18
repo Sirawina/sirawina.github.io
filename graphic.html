@@ -8,140 +8,11 @@
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="./styles.css">
 
-  <style>
-    .masonry {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      column-gap: 16px;
-      width: 100%;
-    }
- 
-    .masonry-column {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      min-width: 0;
-    }
-
-    /* IMAGE-BASED SUBPAGE HEADER */
-
-    .subpage-header {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 30px;
-      width: 100%;
-      margin: 30px 0 28px;
-      white-space: nowrap;
-    }
-
-    .subpage-back {
-      display: block;
-      line-height: 0;
-    }
-
-    .subpage-back img {
-      display: block;
-      width: auto;
-      height: 34px;
-      max-width: none;
-    }
-
-    .subpage-title {
-      display: block;
-      line-height: 0;
-    }
-
-    .subpage-title img {
-      display: block;
-      width: auto;
-      height: 28px;
-      max-width: none;
-    }
-
-    .subpage-back:hover,
-    .subpage-back:focus-visible {
-      opacity: 0.65;
-    }
-
-    .subpage-back:focus-visible {
-      outline: 2px solid var(--focus);
-      outline-offset: 4px;
-    }
-
-    /* IMAGE LIGHTBOX */
-
-    .image-toggle {
-      display: none;
-    }
-
-    .image-lightbox {
-      display: none;
-      position: fixed;
-      inset: 0;
-      z-index: 9999;
-      align-items: center;
-      justify-content: center;
-      background: rgba(0, 0, 0, 0.75);
-    }
-
-    .image-toggle:checked + .image-lightbox {
-      display: flex;
-    }
-
-    .image-lightbox img {
-      display: block;
-      max-width: 90vw;
-      max-height: 90vh;
-      width: auto;
-      height: auto;
-      cursor: zoom-out;
-    }
-
-    .masonry-item > label {
-      display: block;
-      cursor: zoom-in;
-    }
-
-    .top-link {
-      position: fixed;
-      left: 50%;
-      bottom: 20px;
-      transform: translateX(-50%);
-      display: block;
-      line-height: 0;
-    }
-
-    .top-link img {
-      display: block;
-      width: auto;
-      height: 20px;
-      max-width: none;
-    }
-
-    @media (max-width: 899px) {
-      .masonry {
-        grid-template-columns: 1fr;
-      }
-
-      .subpage-header {
-	    margin: 1px 0 0;
-        gap: 16px;
-        margin-bottom: 30px;
-      }
-
-      .subpage-title img {
-        height: 25px;
-      }
-    
-  </style>
-
 </head>
 
 <body>
 
-  <main class="subpage">
-
+  <main class="subpage portfolio-subpage">
 
 <header class="subpage-header">
 
@@ -168,12 +39,10 @@
 
 </header>
 
-
 <section
   class="masonry"
   aria-label="GRAPHIC projects"
 >
-
 
   <!-- START COLUMN 1 -->
 
@@ -186,12 +55,12 @@
   </div>
     <article class="masonry-item">
 
-      <label for="image-1">
+      <div class="gallery-image">
         <img
           src="./GrDesign/1.png"
           alt="PROJECT TITLE"
         >
-      </label>
+      </div>
 
       <div class="masonry-caption">
 
@@ -205,10 +74,7 @@
 
     </article>
 
-
-
   </div>
-
 
   <!-- START COLUMN 2 -->
 
@@ -221,12 +87,12 @@
   </div>
     <article class="masonry-item">
 
-      <label for="image-4">
+      <div class="gallery-image">
         <img
           src="./GrDesign/13.png"
           alt="IDENTITY DESIGN"
         >
-      </label>
+      </div>
 
       <div class="masonry-caption">
 
@@ -240,10 +106,7 @@
 
     </article>
 
-
-
   </div>
-
 
   <!-- START COLUMN 3 -->
 
@@ -256,31 +119,28 @@
   </div>
     <article class="masonry-item">
 
-      <label for="image-6">
+      <div class="gallery-image">
         <img
           src="./GrDesign/25.png"
           alt="POSTER SERIES"
         >
-      </label>
+      </div>
 
       <div class="masonry-caption">
 
         <h2 class="masonry-title"></h2>
 
         <p class="masonry-description">
-        desc 
+        desc
         </p>
 
       </div>
 
     </article>
 
-
-    
   </div>
 
 </section>
-
 
 <a
   class="top-link"
@@ -292,7 +152,6 @@
     alt="TOP"
   >
 </a>
-
 
   </main>
 

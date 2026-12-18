@@ -8,142 +8,11 @@
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="./styles.css">
 
-  <style>
-    .masonry {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      column-gap: 16px;
-      width: 100%;
-    }
- 
-    .masonry-column {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      min-width: 0;
-    }
-
-    /* IMAGE-BASED SUBPAGE HEADER */
-
-    .subpage-header {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 30px;
-      width: 100%;
-      margin: 30px 0 28px;
-      white-space: nowrap;
-    }
-
-    .subpage-back {
-      display: block;
-      line-height: 0;
-    }
-
-    .subpage-back img {
-      display: block;
-      width: auto;
-      height: 34px;
-      max-width: none;
-    }
-
-    .subpage-title {
-      display: block;
-      line-height: 0;
-    }
-
-    .subpage-title img {
-      display: block;
-      width: auto;
-      height: 28px;
-      max-width: none;
-    }
-
-    .subpage-back:hover,
-    .subpage-back:focus-visible {
-      opacity: 0.65;
-    }
-
-    .subpage-back:focus-visible {
-      outline: 2px solid var(--focus);
-      outline-offset: 4px;
-    }
-
-    /* IMAGE LIGHTBOX */
-
-    .image-toggle {
-      display: none;
-    }
-
-    .image-lightbox {
-      display: none;
-      position: fixed;
-      inset: 0;
-      z-index: 9999;
-      align-items: center;
-      justify-content: center;
-      background: rgba(0, 0, 0, 0.75);
-    }
-
-    .image-toggle:checked + .image-lightbox {
-      display: flex;
-    }
-
-    .image-lightbox img {
-      display: block;
-      max-width: 90vw;
-      max-height: 90vh;
-      width: auto;
-      height: auto;
-      cursor: zoom-out;
-    }
-
-    .masonry-item > label {
-      display: block;
-      cursor: zoom-in;
-    }
-
-    .top-link {
-      position: fixed;
-      left: 50%;
-      bottom: 20px;
-      transform: translateX(-50%);
-      display: block;
-      line-height: 0;
-    }
-
-    .top-link img {
-      display: block;
-      width: auto;
-      height: 20px;
-      max-width: none;
-    }
-
-    @media (max-width: 899px) {
-      .masonry {
-        grid-template-columns: 1fr;
-      }
-
-      .subpage-header {
-	    margin: 1px 0 0;
-        gap: 16px;
-        margin-bottom: 30px;
-      }
-
-      .subpage-title img {
-        height: 25px;
-      }
-	  .subpage-back img {
-        height: 31px;
-      }
-  </style>
-
 </head>
 
 <body>
 
-  <main class="subpage">
-
+  <main class="subpage portfolio-subpage illustration-page">
 
 <header class="subpage-header">
 
@@ -170,7 +39,6 @@
 
 </header>
 
-
 <section
   class="masonry"
   aria-label="ILLUSTRATION projects"
@@ -180,9 +48,9 @@
 
     <article class="masonry-item">
 
-      <label for="image-1">
+      <div class="gallery-image">
         <img src="./Illustration/1.png" alt="PROJECT TITLE">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
@@ -191,12 +59,11 @@
 
     </article>
 
-
     <article class="masonry-item">
 
-      <label for="image-2">
+      <div class="gallery-image">
         <img src="./Illustration/2.png" alt="PROJECT TITLE">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
@@ -204,13 +71,12 @@
       </div>
 
     </article>
-
 
     <article class="masonry-item">
 
-      <label for="image-3">
+      <div class="gallery-image">
         <img src="./Illustration/12.png" alt="PROJECT NAME">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
@@ -218,12 +84,12 @@
       </div>
 
     </article>
-	
+
 	    <article class="masonry-item">
 
-      <label for="image-3">
+      <div class="gallery-image">
         <img src="./Illustration/13.png" alt="PROJECT NAME">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
@@ -231,12 +97,12 @@
       </div>
 
     </article>
-	
+
 	    <article class="masonry-item">
 
-      <label for="image-3">
+      <div class="gallery-image">
         <img src="./Illustration/14.png" alt="PROJECT NAME">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
@@ -247,14 +113,13 @@
 
   </div>
 
-
   <div class="masonry-column">
 
     <article class="masonry-item">
 
-      <label for="image-4">
+      <div class="gallery-image">
         <img src="./Illustration/5.png" alt="PROJECT TITLE">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
@@ -263,12 +128,11 @@
 
     </article>
 
-
     <article class="masonry-item">
 
-      <label for="image-5">
+      <div class="gallery-image">
         <img src="./Illustration/6.png" alt="PROJECT TITLE">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
@@ -278,9 +142,9 @@
     </article>
 		    <article class="masonry-item">
 
-      <label for="image-3">
+      <div class="gallery-image">
         <img src="./Illustration/15.png" alt="PROJECT NAME">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
@@ -290,9 +154,9 @@
     </article>
 		    <article class="masonry-item">
 
-      <label for="image-3">
+      <div class="gallery-image">
         <img src="./Illustration/16.png" alt="PROJECT NAME">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
@@ -302,9 +166,9 @@
     </article>
 		    <article class="masonry-item">
 
-      <label for="image-3">
+      <div class="gallery-image">
         <img src="./Illustration/17.png" alt="PROJECT NAME">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
@@ -315,14 +179,13 @@
 
   </div>
 
-
   <div class="masonry-column">
 
     <article class="masonry-item">
 
-      <label for="image-6">
+      <div class="gallery-image">
         <img src="./Illustration/7.png" alt="PROJECT TITLE">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
@@ -331,12 +194,11 @@
 
     </article>
 
-
     <article class="masonry-item">
 
-      <label for="image-7">
+      <div class="gallery-image">
         <img src="./Illustration/8.png" alt="PROJECT TITLE">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
@@ -345,12 +207,11 @@
 
     </article>
 
-
     <article class="masonry-item">
 
-      <label for="image-8">
+      <div class="gallery-image">
         <img src="./Illustration/9.png" alt="PROJECT TITLE">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
@@ -359,12 +220,11 @@
 
     </article>
 
-
     <article class="masonry-item">
 
-      <label for="image-9">
+      <div class="gallery-image">
         <img src="./Illustration/10.png" alt="PROJECT TITLE">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
@@ -373,12 +233,11 @@
 
     </article>
 
-
     <article class="masonry-item">
 
-      <label for="image-10">
+      <div class="gallery-image">
         <img src="./Illustration/11.png" alt="PROJECT TITLE">
-      </label>
+      </div>
 
       <div class="masonry-caption">
         <h2 class="masonry-title"></h2>
@@ -391,7 +250,6 @@
 
 </section>
 
-
 <a
   class="top-link"
   href="#"
@@ -402,5 +260,6 @@
     alt="TOP"
   >
 </a>
+  </main>
 </body>
 </html>
